@@ -1,0 +1,10 @@
+node_modules/
+.preview/
+test-results/
+playwright-report/
+*.log
+Thumbs.db
+.DS_Store
+/promt.txt
+/prompt.txt
+/rania-website.zip
